@@ -10,6 +10,8 @@ To create a package that will provide users with the possibility to:
 ## TBD
 - Add a check to see how numpy ndarray is shaped (whether (bands, width, height) or (width, height, bands)). 
 - Add a download only function. 
+- Build on existing configuration tracking of sentinel imagery to allow for easy to use index operations
+- Build to allow versatility when expanding from Sentinel 2 to include Landsat, etc. 
 - Add functions for most common indexes. 
 - Add unit tests
 - Publish via PyPi
